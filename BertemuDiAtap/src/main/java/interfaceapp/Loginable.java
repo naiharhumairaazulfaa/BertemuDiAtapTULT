@@ -4,10 +4,6 @@
  */
 package interfaceapp;
 
-/**
- *
- * @author mahar
- */
 public interface Loginable {
         public void login();
         public void logout();

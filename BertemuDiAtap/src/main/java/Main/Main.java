@@ -4,11 +4,9 @@
  */
 package Main;
 
-/**
- *
- * @author mahar
- */
+
 import java.util.Scanner;
+
 import model.Admin;
 import model.Kasir;
 import model.TampilMenu;
