@@ -1,0 +1,16 @@
+model\Kasir.class
+service\ProdukService.class
+service\PesananService.class
+service\TransaksiService.class
+model\Produk.class
+interfaceapp\Loginable.class
+service\AuthService.class
+model\Struk.class
+model\Pesanan.class
+model\Kategori.class
+model\TampilMenu.class
+Main\Main.class
+model\Pembayaran.class
+model\User.class
+model\Admin.class
+model\Transaksi.class
