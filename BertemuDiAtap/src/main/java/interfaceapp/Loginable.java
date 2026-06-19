@@ -1,9 +1,8 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
-package interfaceapp;
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> e5a06025a272510a291137543a687726a623c4e5
 public interface Loginable {
         public void login();
         public void logout();
